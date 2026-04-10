@@ -1,0 +1,19 @@
+datasets:
+  adult:
+    target: "income"
+    clients:
+      client_A:
+        - age
+        - education-num
+        - marital-status
+        - relationship
+        - race
+        - sex
+        - native-country
+      client_B:
+        - workclass
+        - occupation
+        - capital-gain
+        - capital-loss
+        - hours-per-week
+        - fnlwgt

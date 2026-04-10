@@ -1,0 +1,12 @@
+federation:
+  dataset_name: "adult"
+  embedding_dim: 4
+  epochs: 30
+  batch_size: 64
+  learning_rate: 0.001
+
+clients:
+  client_A:
+    input_dim: 7
+  client_B:
+    input_dim: 6

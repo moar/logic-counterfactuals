@@ -1,0 +1,10 @@
+adult:
+  immutable:
+    - sex
+    - race
+    - native-country
+    - fnlwgt
+
+  monotonic_increasing:
+    - age
+    - education-num
